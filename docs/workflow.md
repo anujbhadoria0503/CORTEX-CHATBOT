@@ -146,7 +146,3 @@ flowchart TD
     I --> J
     J --> K[Save CSV results]
 ~~~
-
-The checked-in evaluation script uses a Groq evaluator model and BGE embeddings. The committed CSV records ten question rows. Its average metrics are approximately 0.7917 faithfulness, 0.9110 answer relevancy, 0.7000 context precision and 0.9250 context recall.
-
-The evaluation script currently contains absolute local paths for its environment file and CSV output destination.
