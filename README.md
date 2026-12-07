@@ -218,8 +218,3 @@ These values summarize the saved evaluation run in the repository; they are not 
 - The PDF parser skips the second PDF page in its current implementation.
 - The current RAG deletion route deletes conversation/message records. It does not currently remove the related Qdrant vectors or uploaded file in the inspected implementation.
 - The Qdrant payload includes session_id, while the current SQLAlchemy Document model stores id, filename and chunk.
-- No agentic workflow is implemented in the current inspected source; this repository's implemented application is the RAG chatbot and evaluation pipeline.
-
-## License
-
-No license file was present in the repository tree when this documentation was prepared.
